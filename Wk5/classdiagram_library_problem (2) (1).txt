@@ -1,0 +1,16 @@
+Consider the world of libraries. A library has books, videos, and CDs that it loans to its users. All library material has a id# and a title. In addition, books have one or more authors, videos have one producer and one or more actors, while CDs have one or more entertainers. The library maintains one or more copies of each library item (book, video or CD).
+
+Copies of all library material can be loaned to users. Reference-only material is loaned for 2hrs and can’t be removed from the library. Other material can be loaned for 2 weeks. For every loan, the library records the user, the loan date and time, and the return date and time. For users, the library maintains their name, address and phone number.
+ 
+User/Actor: LibraryUser
+Use cases:
+Search for materials
+View materials - including details
+View my Loans
+Borrow materials
+Return materials
+Place Holds
+
+
+
+Draw a UML class diagram for the application design.
